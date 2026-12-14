@@ -6,6 +6,20 @@ log-level: info
 proxies:
 - name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
   type: vless
+  server: cdn.664667.xyz
+  port: 443
+  uuid: fa9e2f53-e59c-44c6-8799-c33bb59aa42f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: baoke.664667.xyz
+  network: ws
+  ws-opts:
+    path: /u/special/video/HUNNHEIDFwkPFkZNEw8YFhZFSEpZWFRIQQkRFBJbG01DRFMVFRZWF1ZEDxFbFVsbTw9cWxBCQ1laXBsXQUVDDFUMAFZYAApQU09WFVcIUkQDC1BNQQEWRAxEWRoNCAAcWk4=
+    headers:
+      Host: baoke.664667.xyz
+- name: 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
+  type: vless
   server: 2.27.243.120
   port: 443
   uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
@@ -13,20 +27,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
-- name: 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
-  type: vless
-  server: www.shopify.com
-  port: 443
-  uuid: 5043349c-1d28-4011-9a1c-45ba0113cea2
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 001-4e8.pages.dev
-  network: ws
-  ws-opts:
-    path: /video/ThJASkNRG1kPQhdGSA8YEkRCSEsPUA5IFg9AF0BfEx9BFQBBRkdbQVcWA0FbQQoQFA9cX0JFQ1gMVEEXFkMSDwYEAgNbXVQGAh5bQ1ZaXhQDXwFGGgEWQF5DWRtbAFAaB0g=
-    headers:
-      Host: 001-4e8.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
