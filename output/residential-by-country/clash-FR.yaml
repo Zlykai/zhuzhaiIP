@@ -6,20 +6,6 @@ log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 (家宽) - xiaohe
   type: vless
-  server: 185.126.66.96
-  port: 24450
-  uuid: cefdbe02-105f-4b6c-89ec-dffae73de9a6
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 84-38-184-32.sslip.io
-  network: ws
-  ws-opts:
-    path: /region-2
-    headers:
-      Host: 84-38-184-32.sslip.io
-- name: 🇫🇷 法国 (France) 02 (家宽) - xiaohe
-  type: vless
   server: cf.877774.xyz
   port: 443
   uuid: 5043349c-1d28-4011-9a1c-45ba0113cea2
@@ -32,6 +18,20 @@ proxies:
     path: /video/ThJASkNRG1kPQhdGSA8YEkRCSEsPUA5IFg9AF0BfEx9BFQBBRkdbQVcWA0FbQQoQFA9cX0JFQ1gMVEEXFkYMDFFDQ1wNSw5CUF5TRB1aXBcPHUZCV19AEgsIFAsc
     headers:
       Host: 001-4e8.pages.dev
+- name: 🇫🇷 法国 (France) 02 (家宽) - xiaohe
+  type: vless
+  server: 185.126.66.96
+  port: 24450
+  uuid: cefdbe02-105f-4b6c-89ec-dffae73de9a6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 84-38-184-32.sslip.io
+  network: ws
+  ws-opts:
+    path: /region-2
+    headers:
+      Host: 84-38-184-32.sslip.io
 proxy-groups:
 - name: PROXIES
   type: select
